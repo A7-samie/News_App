@@ -18,8 +18,8 @@ A Flutter news application that fetches the latest headlines and allows users to
 
 ## 📸 Screenshots
 
-| Home Screen | Search Screen | Details Screen |
-|---|---|---|
+
+
 | ![SplashScreen](Screenshot_1795892723.png) |![HomeScreen](Screenshot_1795912251.png) | ![HomeScreenWithSearchFild](Screenshot_1795912309.png) | ![SearchScreen](Screenshot_1795912514.png) | ![DetailsScreen](Screenshot_1795912355.png)
 
 
